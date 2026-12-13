@@ -1,0 +1,41 @@
+# 编译产物
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.ihx
+*.mem
+*.asm
+*.rel
+*.sym
+*.rst
+*.lk
+*.noi
+*.adb
+*.cdb
+
+# 三方 SDK（体积大，不进仓库；按 README 说明自行 clone）
+third_party/
+
+# Keil / IAR / STM32CubeIDE 本地产物
+Objects/
+Listings/
+DebugConfig/
+ReleaseConfig/
+*.uvguix.*
+*.uvoptx
+*.ioc.bak
+.stm32cubemx/
+.settings/
+.metadata/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
